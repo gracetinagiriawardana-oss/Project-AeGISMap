@@ -10,10 +10,10 @@ rumah sakit, pemadam kebakaran, dan posko terdekat lengkap dengan alamat dan nom
 
 | | |
 |---|---|
-| Nama | (Gracetina Giriawardana) |
-| NIM | (255150707111044) |
-| Mata kuliah | (Pemrograman Aplikasi berbasis Website) |
-| Dosen pengampu | (Rizal Setya Perdana, S.Kom., M.Kom., Ph.D.) |
+| Nama | Gracetina Giriawardana |
+| NIM | 255150707111044 |
+| Mata kuliah | Pemrograman Aplikasi berbasis Website |
+| Dosen pengampu | Rizal Setya Perdana, S.Kom., M.Kom., Ph.D. |
 | Tahun | 2026 |
 
 ## Latar belakang dan tujuan
