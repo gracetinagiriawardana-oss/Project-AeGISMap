@@ -4,7 +4,7 @@ Aplikasi web peta tanggap darurat untuk wilayah Malang, Jawa Timur. Menampilkan 
 (kebakaran, banjir, tanah longsor, angin kencang), panduan siaga untuk tiap bencana, serta lokasi
 rumah sakit, pemadam kebakaran, dan posko terdekat lengkap dengan alamat dan nomor telepon.
 
-**Demo online:** https://gracetinagiriawardana-oss.github.io/Project-AeGIS-Map/
+**Demo online:** https://gracetinagiriawardana-oss.github.io/Project-AeGISMap/
 
 ## Identitas proyek
 
