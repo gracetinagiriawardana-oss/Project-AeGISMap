@@ -16,11 +16,6 @@ rumah sakit, pemadam kebakaran, dan posko terdekat lengkap dengan alamat dan nom
 | Dosen pengampu | Rizal Setya Perdana, S.Kom., M.Kom., Ph.D. |
 | Tahun | 2026 |
 
-## Latar belakang dan tujuan
-
-(Isi 2 sampai 3 kalimat: masalah yang ingin diselesaikan, misalnya warga sulit mendapatkan informasi
-bahaya dan kontak darurat terdekat secara cepat, dan tujuan aplikasi ini.)
-
 ## Fitur
 
 - Peta interaktif dengan marker bahaya dan lingkaran area terdampak
@@ -57,13 +52,6 @@ Project-AeGIS-Map/
 └── .gitignore
 ```
 
-## Cara menjalankan
-
-1. Clone atau unduh repository ini.
-2. Buka folder di VS Code.
-3. Pasang ekstensi **Live Server**, klik kanan `index.html`, pilih **Open with Live Server**.
-4. Koneksi internet diperlukan (peta dan font dimuat dari internet).
-
 ## Sumber data
 
 - Kontak dan alamat rumah sakit: situs resmi dan direktori publik.
@@ -84,21 +72,3 @@ Project-AeGIS-Map/
 - Login pengguna dan halaman admin untuk verifikasi laporan
 - Notifikasi push
 
-## Dokumentasi
-
-Penjelasan lengkap tiap file dan alur program: [docs/PENJELASAN-KODE.md](docs/PENJELASAN-KODE.md)
-
-<!-- Setelah menambahkan file screenshot ke docs/screenshots/, hapus tanda komentar ini dan penutupnya
-
-## Tangkapan layar
-
-![Mode terang](docs/screenshots/mode-terang.png)
-![Panduan bencana](docs/screenshots/panduan.png)
-![Mode gelap](docs/screenshots/mode-gelap.png)
-
--->
-
-## Catatan penggunaan alat bantu
-
-(Sesuaikan dengan aturan kampus. Contoh: Sebagian kode dibuat dengan bantuan asisten AI, kemudian
-dipelajari, diuji, dan disesuaikan oleh penulis.)
